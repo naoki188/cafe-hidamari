@@ -9,14 +9,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.querySelector('.nav-toggle');
   const navList = document.querySelector('.nav-list');
   if (toggle && navList) {
+    const setNavLabel = (isOpen) => {
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.setAttribute('aria-label', isOpen ? 'メニューを閉じる' : 'メニューを開く');
+    };
     toggle.addEventListener('click', () => {
       const isOpen = navList.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
+      setNavLabel(isOpen);
     });
     navList.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         navList.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+        setNavLabel(false);
       });
     });
   }
