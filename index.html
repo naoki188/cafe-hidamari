@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>喫茶ひだまり | カフェ・喫茶店</title>
+<meta name="description" content="喫茶ひだまり — 心なごむ一杯と手作りの焼き菓子をお届けする、小さな喫茶店です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">喫茶ひだまり</a>
+    <nav class="main-nav">
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="#about">こだわり</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#gallery">ギャラリー</a></li>
+        <li><a href="#access">店舗情報</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Coffee &amp; Bakery</p>
+      <h1>ひと息つける、<br>あたたかな時間を。</h1>
+      <p class="hero-lead">丁寧に淹れたコーヒーと、毎朝焼き上げる焼き菓子。<br>喫茶ひだまりで、ゆったりとした午後をどうぞ。</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">メニューを見る</a>
+        <a href="#access" class="btn btn-outline">アクセス</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="cup">
+        <div class="cup-steam s1"></div>
+        <div class="cup-steam s2"></div>
+        <div class="cup-steam s3"></div>
+        <div class="cup-body"></div>
+        <div class="cup-handle"></div>
+        <div class="cup-saucer"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="section-inner">
+      <p class="section-eyebrow">Our Commitment</p>
+      <h2>こだわり</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="about-icon">☕</div>
+          <h3>自家焙煎の豆</h3>
+          <p>厳選した豆を店内で焙煎。香り高く、後味のやさしい一杯をお楽しみいただけます。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">🍰</div>
+          <h3>毎朝手作りの焼き菓子</h3>
+          <p>スコーンやパウンドケーキは毎朝店内で仕込み。素材本来の味を大切にしています。</p>
+        </article>
+        <article class="about-card">
+          <div class="about-icon">🪴</div>
+          <h3>くつろげる空間</h3>
+          <p>木のぬくもりと観葉植物に囲まれた席で、本を片手にゆっくりお過ごしください。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <div class="section-inner">
+      <p class="section-eyebrow">Menu</p>
+      <h2>メニュー</h2>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="drink">ドリンク</button>
+        <button class="tab-btn" data-tab="sweets">焼き菓子</button>
+        <button class="tab-btn" data-tab="food">フード</button>
+      </div>
+
+      <div class="menu-panel active" data-panel="drink">
+        <ul class="menu-list">
+          <li><span class="m-name">ブレンドコーヒー</span><span class="m-dots"></span><span class="m-price">¥550</span></li>
+          <li><span class="m-name">カフェラテ</span><span class="m-dots"></span><span class="m-price">¥600</span></li>
+          <li><span class="m-name">水出しアイスコーヒー</span><span class="m-dots"></span><span class="m-price">¥600</span></li>
+          <li><span class="m-name">ほうじ茶ラテ</span><span class="m-dots"></span><span class="m-price">¥620</span></li>
+          <li><span class="m-name">季節のフルーツティー</span><span class="m-dots"></span><span class="m-price">¥650</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-panel" data-panel="sweets">
+        <ul class="menu-list">
+          <li><span class="m-name">プレーンスコーン</span><span class="m-dots"></span><span class="m-price">¥380</span></li>
+          <li><span class="m-name">レモンパウンドケーキ</span><span class="m-dots"></span><span class="m-price">¥420</span></li>
+          <li><span class="m-name">バナナブレッド</span><span class="m-dots"></span><span class="m-price">¥400</span></li>
+          <li><span class="m-name">本日のクッキー3種</span><span class="m-dots"></span><span class="m-price">¥450</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-panel" data-panel="food">
+        <ul class="menu-list">
+          <li><span class="m-name">厚切りトースト</span><span class="m-dots"></span><span class="m-price">¥500</span></li>
+          <li><span class="m-name">ひだまりサンドセット</span><span class="m-dots"></span><span class="m-price">¥980</span></li>
+          <li><span class="m-name">本日のスープセット</span><span class="m-dots"></span><span class="m-price">¥850</span></li>
+        </ul>
+      </div>
+      <p class="menu-note">※価格はすべて税込です。</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="section-inner">
+      <p class="section-eyebrow">Gallery</p>
+      <h2>ギャラリー</h2>
+      <p class="gallery-note">店内や商品の写真は準備中です。ご用意ができ次第、下の枠に差し替えてください。</p>
+      <div class="gallery-grid">
+        <div class="gallery-item ph-1"><span>店内の様子</span></div>
+        <div class="gallery-item ph-2"><span>ブレンドコーヒー</span></div>
+        <div class="gallery-item ph-3"><span>焼き菓子</span></div>
+        <div class="gallery-item ph-4"><span>窓際の席</span></div>
+        <div class="gallery-item ph-5"><span>ラテアート</span></div>
+        <div class="gallery-item ph-6"><span>季節のケーキ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="access" class="access">
+    <div class="section-inner">
+      <p class="section-eyebrow">Access</p>
+      <h2>店舗情報</h2>
+      <div class="access-grid">
+        <dl class="access-info">
+          <div class="info-row"><dt>店名</dt><dd>喫茶ひだまり</dd></div>
+          <div class="info-row"><dt>住所</dt><dd>〒000-0000<br>東京都〇〇区〇〇 1-2-3</dd></div>
+          <div class="info-row"><dt>電話</dt><dd>03-0000-0000</dd></div>
+          <div class="info-row"><dt>営業時間</dt><dd>9:00 〜 18:00（L.O. 17:30）</dd></div>
+          <div class="info-row"><dt>定休日</dt><dd>毎週水曜日</dd></div>
+          <div class="info-row"><dt>アクセス</dt><dd>〇〇駅 東口より徒歩5分</dd></div>
+        </dl>
+        <div class="access-map">
+          <iframe
+            title="店舗地図"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=139.7570%2C35.6790%2C139.7720%2C35.6870&layer=mapnik"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <p class="map-note">※地図は仮の位置です。実際の住所に合わせて座標を調整してください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="section-inner">
+      <p class="section-eyebrow">Contact</p>
+      <h2>お問い合わせ</h2>
+      <p class="contact-lead">ご予約・貸し切りのご相談などは、下記フォームまたはお電話にてお気軽にどうぞ。</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">お名前 <span class="req">必須</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="form-row">
+          <label for="email">メールアドレス <span class="req">必須</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="form-row">
+          <label for="message">お問い合わせ内容 <span class="req">必須</span></label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">送信する</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="contact-note">
+        ※このフォームはデモ用です。実際に送信するには、フォームの送信先を
+        <a href="https://formspree.io/" target="_blank" rel="noopener">Formspree</a> などの
+        フォーム送信サービスに接続してください（<a href="README.md">README</a> に手順を記載しています）。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <p>&copy; <span id="year"></span> 喫茶ひだまり</p>
+    <p class="footer-sub">本サイトはサンプルとして作成されました。</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
